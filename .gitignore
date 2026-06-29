@@ -1,0 +1,25 @@
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Backend Python
+backend/venv/
+backend/env/
+backend/.env
+backend/**/__pycache__/
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+backend/app/local_db.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
